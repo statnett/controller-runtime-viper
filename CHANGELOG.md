@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.66](https://github.com/statnett/controller-runtime-viper/compare/v0.3.65...v0.3.66) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** Update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#622](https://github.com/statnett/controller-runtime-viper/issues/622)) ([761b464](https://github.com/statnett/controller-runtime-viper/commit/761b4648f12a2f94b8d66788975a7e017b71fe24))
+* **deps:** Update module github.com/onsi/ginkgo/v2 to v2.36.0 ([#626](https://github.com/statnett/controller-runtime-viper/issues/626)) ([22f6b8a](https://github.com/statnett/controller-runtime-viper/commit/22f6b8a861b668f94db730bbcf30c8f3654373a7))
+* **deps:** Update module github.com/onsi/gomega to v1.45.0 ([#627](https://github.com/statnett/controller-runtime-viper/issues/627)) ([0825171](https://github.com/statnett/controller-runtime-viper/commit/0825171b22ae199631702e5d3657f34781a1e51b))
+
 ## [0.3.65](https://github.com/statnett/controller-runtime-viper/compare/v0.3.64...v0.3.65) (2026-11-16)
 
 
