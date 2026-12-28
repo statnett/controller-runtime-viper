@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.67](https://github.com/statnett/controller-runtime-viper/compare/v0.3.66...v0.3.67) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** Update module github.com/go-viper/mapstructure/v2 to v2.6.0 ([#636](https://github.com/statnett/controller-runtime-viper/issues/636)) ([e686797](https://github.com/statnett/controller-runtime-viper/commit/e6867973acc618bd50e10d330d68959020f8fb17))
+* **deps:** Update module github.com/onsi/ginkgo/v2 to v2.38.0 ([#634](https://github.com/statnett/controller-runtime-viper/issues/634)) ([6994111](https://github.com/statnett/controller-runtime-viper/commit/6994111e87b76ab149e2f0f05ce7012c0b5c8fcc))
+
 ## [0.3.66](https://github.com/statnett/controller-runtime-viper/compare/v0.3.65...v0.3.66) (2026-12-15)
 
 
