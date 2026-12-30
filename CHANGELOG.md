@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.68](https://github.com/statnett/controller-runtime-viper/compare/v0.3.67...v0.3.68) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** Update module github.com/onsi/ginkgo/v2 to v2.41.1 ([#638](https://github.com/statnett/controller-runtime-viper/issues/638)) ([e3db45d](https://github.com/statnett/controller-runtime-viper/commit/e3db45da045c7420e4d9147f33809bdb4cf6d43e))
+
 ## [0.3.67](https://github.com/statnett/controller-runtime-viper/compare/v0.3.66...v0.3.67) (2026-12-28)
 
 
